@@ -1,0 +1,14 @@
+customizations:
+  female: rev\lorraine_hair\rev_lorraine_hair_alt.inkcharcustomization
+localization:
+  onscreens:
+    en-us: rev\lorraine_hair\localization\rev_lorraine_hair_alt_localization.json
+resource:
+  scope:
+    player_wa_hair.app:
+      - rev\lorraine_hair\appearances\rev_lorraine_hair_alt.app
+      - rev\lorraine_hair\appearances\rev_lorraine_hair_alt_cyberware.app
+      - rev\lorraine_hair\appearances\fpp\rev_lorraine_hair_alt_fpp.app
+    player_wa_hair.mesh:
+      - rev\lorraine_hair\meshes\rev_lorraine_hair_alt.mesh
+      - rev\lorraine_hair\meshes\rev_lorraine_hair_alt_cyberware.mesh
